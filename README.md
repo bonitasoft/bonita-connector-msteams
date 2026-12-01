@@ -97,4 +97,4 @@ src/main/java/com/bonitasoft/connectors/msteams/
 
 ## License
 
-Copyright (C) 2025 BonitaSoft S.A. — GPLv2
+Copyright (c) 2025 Bonitasoft (trading as Ofelia). Licensed under GPLv2.
