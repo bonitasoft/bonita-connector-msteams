@@ -11,15 +11,15 @@
 
     <name>Bonita Connector - Microsoft Teams</name>
     <description>Bonita BPM connector for Microsoft Teams integration (messages, channels, teams, meetings, files)</description>
-    <url>https://www.bonitasoft.com</url>
+    <url>https://www.ofelia.com</url>
 
     <developers>
         <developer>
-            <id>bonitasoft</id>
-            <name>Bonitasoft</name>
+            <id>ofelia</id>
+            <name>Ofelia</name>
             <email>rd.user@bonitasoft.com</email>
-            <organization>Bonitasoft</organization>
-            <organizationUrl>https://www.bonitasoft.com</organizationUrl>
+            <organization>Ofelia</organization>
+            <organizationUrl>https://www.ofelia.com</organizationUrl>
         </developer>
     </developers>
 
